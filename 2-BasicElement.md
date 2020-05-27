@@ -1,10 +1,10 @@
 # Переменные модуля
-* synapse_learning_rate
-* lqv_learning_rate
-* d_neuron_learning_rate
-* lqv_kernels_usage_threshold_frequency
-* lqv_kernels_usage_frequency_learning_rate
-* d_neuron_reinit_prob
+* synapse_learning_rate (default 0.01) - темп корректировки веса синапсов 
+* lqv_learning_rate (default 0.01) - темп корректировки ядер LQV-кластеров
+* d_neuron_learning_rate (default 0.01) - темп корректировки статистики вознаграждений D-нейрона
+* lqv_kernels_usage_threshold_frequency (default 0.05) - минимальная частота выбора ядра LQV-кластера. "пустые" LQV-кластера автоматически реактивируются, получая другое ядро. 
+* lqv_kernels_usage_frequency_learning_rate (default 0.01) - темп обновления статистики выбора ядра LQV-кластера.
+* d_neuron_reassessment_prob (default 0.001) - Влияет только на D-нейрон. Определяет вероятность переоценки вознаграждения за выбор альтернативного действия. 
 # Классы
 ## Synapse
 Реализация синапса.
